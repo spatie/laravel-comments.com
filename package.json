@@ -20,5 +20,8 @@
         "laravel-mix": "^6.0.43",
         "shiki": "^0.9.5",
         "three": "^0.137.5"
+    },
+    "overrides": {
+        "webpack": "5.105.4"
     }
 }
